@@ -1,0 +1,28 @@
+CYIS Native-Size App Icons
+===========================
+
+These icons use the latest uploaded CYIS logo, cropped to remove transparent margins.
+The circular seal fills 94% of each square icon canvas, with a small white safety margin
+so iOS and Android rounded app masks do not crop the school name or outer ring.
+
+Replace the matching icon files in the same published folder as index.html.
+
+Add/keep this in index.html <head>:
+<link rel="icon" type="image/png" sizes="48x48" href="./favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+
+Keep manifest.json icon entries:
+{
+  "src": "./cyis-icon-192.png",
+  "sizes": "192x192",
+  "type": "image/png"
+},
+{
+  "src": "./cyis-icon-512.png",
+  "sizes": "512x512",
+  "type": "image/png",
+  "purpose": "any maskable"
+}
+
+After publishing, remove the old Home Screen shortcut and add CYIS again.
+iOS/Android determine the final icon display and may apply their own rounded mask.
